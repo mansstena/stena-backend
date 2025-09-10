@@ -1,0 +1,11 @@
+{
+  "Maskin:Motorman": [
+    "STCW Basic Safety",
+    "Medical Certificate",
+    "Engine Room Watchkeeping"
+  ],
+  "Maskin:Chief Engineer": [
+    "STCW Basic Safety",
+    "Medical Certificate"
+  ]
+}

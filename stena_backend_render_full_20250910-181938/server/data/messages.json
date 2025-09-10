@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "thread_id": 1,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 2,
+    "thread_id": 2,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 3,
+    "thread_id": 3,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 4,
+    "thread_id": 4,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 5,
+    "thread_id": 5,
+    "from": "admin@stenaline.com",
+    "text": "Hej Vinga! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 6,
+    "thread_id": 6,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 7,
+    "thread_id": 7,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 8,
+    "thread_id": 8,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 9,
+    "thread_id": 9,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 10,
+    "thread_id": 10,
+    "from": "admin@stenaline.com",
+    "text": "Hej Jutlandica! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 11,
+    "thread_id": 11,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 12,
+    "thread_id": 12,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 13,
+    "thread_id": 13,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 14,
+    "thread_id": 14,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 15,
+    "thread_id": 15,
+    "from": "admin@stenaline.com",
+    "text": "Hej Germanica! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 16,
+    "thread_id": 16,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 17,
+    "thread_id": 17,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 18,
+    "thread_id": 18,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 19,
+    "thread_id": 19,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 20,
+    "thread_id": 20,
+    "from": "admin@stenaline.com",
+    "text": "Hej Danica! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 21,
+    "thread_id": 21,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 22,
+    "thread_id": 22,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 23,
+    "thread_id": 23,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 24,
+    "thread_id": 24,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 25,
+    "thread_id": 25,
+    "from": "admin@stenaline.com",
+    "text": "Hej Scandinavica! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 26,
+    "thread_id": 26,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 27,
+    "thread_id": 27,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 28,
+    "thread_id": 28,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 29,
+    "thread_id": 29,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 30,
+    "thread_id": 30,
+    "from": "admin@stenaline.com",
+    "text": "Hej Mecklenburg-Vorpommern! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 31,
+    "thread_id": 31,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 32,
+    "thread_id": 32,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 33,
+    "thread_id": 33,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 34,
+    "thread_id": 34,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 35,
+    "thread_id": 35,
+    "from": "admin@stenaline.com",
+    "text": "Hej M/S Skåne! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  },
+  {
+    "id": 36,
+    "thread_id": 36,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 37,
+    "thread_id": 37,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 38,
+    "thread_id": 38,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 39,
+    "thread_id": 39,
+    "from": "hr@stenaline.com",
+    "text": "Välkommen! Kolla dina certifikat och schema.",
+    "created_at": "2025-09-10T08:00:00Z"
+  },
+  {
+    "id": 40,
+    "thread_id": 40,
+    "from": "admin@stenaline.com",
+    "text": "Hej Natica! Rapportera journal och extra-personal här.",
+    "created_at": "2025-09-10T09:00:00Z"
+  }
+]

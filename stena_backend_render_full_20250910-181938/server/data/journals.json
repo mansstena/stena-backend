@@ -1,0 +1,1122 @@
+[
+  {
+    "id": 1,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 2,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 3,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 4,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 5,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 6,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 7,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 8,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 9,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 10,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 11,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 12,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 13,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 14,
+    "vessel": "Vinga",
+    "chief": "maskinchef.vinga@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.vinga@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 15,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 16,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 17,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 18,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 19,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 20,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 21,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 22,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 23,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 24,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 25,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 26,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 27,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 28,
+    "vessel": "Jutlandica",
+    "chief": "maskinchef.jutlandica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.jutlandica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 29,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 30,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 31,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 32,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 33,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 34,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 35,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 36,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 37,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 38,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 39,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 40,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 41,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 42,
+    "vessel": "Germanica",
+    "chief": "maskinchef.germanica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.germanica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 43,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 44,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 45,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 46,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 47,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 48,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 49,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 50,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 51,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 52,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 53,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 54,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 55,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 56,
+    "vessel": "Danica",
+    "chief": "maskinchef.danica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.danica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 57,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 58,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 59,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 60,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 61,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 62,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 63,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 64,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 65,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 66,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 67,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 68,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 69,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 70,
+    "vessel": "Scandinavica",
+    "chief": "maskinchef.scandinavica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.scandinavica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 71,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 72,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 73,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 74,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 75,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 76,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 77,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 78,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 79,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 80,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 81,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 82,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 83,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 84,
+    "vessel": "Mecklenburg-Vorpommern",
+    "chief": "maskinchef.mecklenburg-vorpommern@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.mecklenburg-vorpommern@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 85,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 86,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 87,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 88,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 89,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 90,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 91,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 92,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 93,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 94,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 95,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 96,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 97,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 98,
+    "vessel": "M/S Skåne",
+    "chief": "maskinchef.msskåne@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.msskåne@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 99,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 100,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 101,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 102,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 103,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 104,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 105,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin1.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 106,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-01",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 107,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-02",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 108,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-03",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 109,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-04",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 110,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-05",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 111,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-06",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  },
+  {
+    "id": 112,
+    "vessel": "Natica",
+    "chief": "maskinchef.natica@stenaline.com",
+    "date": "2025-09-07",
+    "person_email": "maskin2.natica@stenaline.com",
+    "hours": 12,
+    "hourly_rate": 220,
+    "note": "Ordinarie vakt"
+  }
+]

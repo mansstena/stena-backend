@@ -1,0 +1,450 @@
+{
+  "maskin1.vinga@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-03-19"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-09"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-16"
+    }
+  ],
+  "maskin2.vinga@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-01-03"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-12"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-24"
+    }
+  ],
+  "maskin3.vinga@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-04-19"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-05"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-20"
+    }
+  ],
+  "maskin4.vinga@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-04-10"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-24"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-16"
+    }
+  ],
+  "maskin1.jutlandica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-02-16"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-02"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-05"
+    }
+  ],
+  "maskin2.jutlandica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-06-05"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-21"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-03"
+    }
+  ],
+  "maskin3.jutlandica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-04-12"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-05"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-23"
+    }
+  ],
+  "maskin4.jutlandica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-08-20"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-09"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-06"
+    }
+  ],
+  "maskin1.germanica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-08-28"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-28"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-15"
+    }
+  ],
+  "maskin2.germanica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-08-09"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-17"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-12"
+    }
+  ],
+  "maskin3.germanica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-05-10"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-22"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-21"
+    }
+  ],
+  "maskin4.germanica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-02-20"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-25"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-17"
+    }
+  ],
+  "maskin1.danica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-06-16"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-10"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-08"
+    }
+  ],
+  "maskin2.danica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-09-14"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-12"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-06"
+    }
+  ],
+  "maskin3.danica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-03-04"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-15"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-08"
+    }
+  ],
+  "maskin4.danica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-01-26"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-04"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-07"
+    }
+  ],
+  "maskin1.scandinavica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-03-14"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-14"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-10"
+    }
+  ],
+  "maskin2.scandinavica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-03-08"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-20"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-06"
+    }
+  ],
+  "maskin3.scandinavica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-05-27"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-01"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-10"
+    }
+  ],
+  "maskin4.scandinavica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-07-27"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-06"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-06"
+    }
+  ],
+  "maskin1.mecklenburg-vorpommern@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-04-22"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-14"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-18"
+    }
+  ],
+  "maskin2.mecklenburg-vorpommern@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-08-23"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-10"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-03"
+    }
+  ],
+  "maskin3.mecklenburg-vorpommern@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-02-24"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-18"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-23"
+    }
+  ],
+  "maskin4.mecklenburg-vorpommern@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-09-03"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-20"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-10"
+    }
+  ],
+  "maskin1.msskåne@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-01-16"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-25"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-05"
+    }
+  ],
+  "maskin2.msskåne@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-02-07"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-10"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-08"
+    }
+  ],
+  "maskin3.msskåne@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-03-21"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-27"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-16"
+    }
+  ],
+  "maskin4.msskåne@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-09-12"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-01"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-01"
+    }
+  ],
+  "maskin1.natica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-06-02"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-10-26"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-08-03"
+    }
+  ],
+  "maskin2.natica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-02-20"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-27"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-09-27"
+    }
+  ],
+  "maskin3.natica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-07-14"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-12-04"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-12"
+    }
+  ],
+  "maskin4.natica@stenaline.com": [
+    {
+      "type": "STCW Basic Safety",
+      "expires": "2026-04-09"
+    },
+    {
+      "type": "Medical Certificate",
+      "expires": "2025-11-01"
+    },
+    {
+      "type": "Engine Room Watchkeeping",
+      "expires": "2025-07-08"
+    }
+  ]
+}

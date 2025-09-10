@@ -1,0 +1,12 @@
+
+services:
+  - type: web
+    name: stena-backend
+    env: node
+    plan: free
+    region: frankfurt
+    rootDir: server
+    buildCommand: "npm install"
+    startCommand: "node index.js"
+    autoDeploy: true
+    healthCheckPath: "/api/health"

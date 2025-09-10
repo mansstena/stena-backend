@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "title": "HR - maskin1.vinga@stenaline.com",
+    "participants": [
+      "maskin1.vinga@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "HR - maskin2.vinga@stenaline.com",
+    "participants": [
+      "maskin2.vinga@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "HR - maskin3.vinga@stenaline.com",
+    "participants": [
+      "maskin3.vinga@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "HR - maskin4.vinga@stenaline.com",
+    "participants": [
+      "maskin4.vinga@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Admin - Vinga",
+    "participants": [
+      "maskinchef.vinga@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "HR - maskin1.jutlandica@stenaline.com",
+    "participants": [
+      "maskin1.jutlandica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "HR - maskin2.jutlandica@stenaline.com",
+    "participants": [
+      "maskin2.jutlandica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "HR - maskin3.jutlandica@stenaline.com",
+    "participants": [
+      "maskin3.jutlandica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "HR - maskin4.jutlandica@stenaline.com",
+    "participants": [
+      "maskin4.jutlandica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Admin - Jutlandica",
+    "participants": [
+      "maskinchef.jutlandica@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "HR - maskin1.germanica@stenaline.com",
+    "participants": [
+      "maskin1.germanica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "HR - maskin2.germanica@stenaline.com",
+    "participants": [
+      "maskin2.germanica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "HR - maskin3.germanica@stenaline.com",
+    "participants": [
+      "maskin3.germanica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "HR - maskin4.germanica@stenaline.com",
+    "participants": [
+      "maskin4.germanica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Admin - Germanica",
+    "participants": [
+      "maskinchef.germanica@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "HR - maskin1.danica@stenaline.com",
+    "participants": [
+      "maskin1.danica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "HR - maskin2.danica@stenaline.com",
+    "participants": [
+      "maskin2.danica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "HR - maskin3.danica@stenaline.com",
+    "participants": [
+      "maskin3.danica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "HR - maskin4.danica@stenaline.com",
+    "participants": [
+      "maskin4.danica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Admin - Danica",
+    "participants": [
+      "maskinchef.danica@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "HR - maskin1.scandinavica@stenaline.com",
+    "participants": [
+      "maskin1.scandinavica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "HR - maskin2.scandinavica@stenaline.com",
+    "participants": [
+      "maskin2.scandinavica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "HR - maskin3.scandinavica@stenaline.com",
+    "participants": [
+      "maskin3.scandinavica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "HR - maskin4.scandinavica@stenaline.com",
+    "participants": [
+      "maskin4.scandinavica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Admin - Scandinavica",
+    "participants": [
+      "maskinchef.scandinavica@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "HR - maskin1.mecklenburg-vorpommern@stenaline.com",
+    "participants": [
+      "maskin1.mecklenburg-vorpommern@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "HR - maskin2.mecklenburg-vorpommern@stenaline.com",
+    "participants": [
+      "maskin2.mecklenburg-vorpommern@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "HR - maskin3.mecklenburg-vorpommern@stenaline.com",
+    "participants": [
+      "maskin3.mecklenburg-vorpommern@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "HR - maskin4.mecklenburg-vorpommern@stenaline.com",
+    "participants": [
+      "maskin4.mecklenburg-vorpommern@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Admin - Mecklenburg-Vorpommern",
+    "participants": [
+      "maskinchef.mecklenburg-vorpommern@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "HR - maskin1.msskåne@stenaline.com",
+    "participants": [
+      "maskin1.msskåne@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "HR - maskin2.msskåne@stenaline.com",
+    "participants": [
+      "maskin2.msskåne@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "HR - maskin3.msskåne@stenaline.com",
+    "participants": [
+      "maskin3.msskåne@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "HR - maskin4.msskåne@stenaline.com",
+    "participants": [
+      "maskin4.msskåne@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Admin - M/S Skåne",
+    "participants": [
+      "maskinchef.msskåne@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "HR - maskin1.natica@stenaline.com",
+    "participants": [
+      "maskin1.natica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "HR - maskin2.natica@stenaline.com",
+    "participants": [
+      "maskin2.natica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "HR - maskin3.natica@stenaline.com",
+    "participants": [
+      "maskin3.natica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "HR - maskin4.natica@stenaline.com",
+    "participants": [
+      "maskin4.natica@stenaline.com",
+      "hr@stenaline.com"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Admin - Natica",
+    "participants": [
+      "maskinchef.natica@stenaline.com",
+      "admin@stenaline.com"
+    ]
+  }
+]
